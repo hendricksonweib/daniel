@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FELIZ NOSSO DIA 24</title>
+<STYle>
+body{
+
+    background-color: red;
+}
+.painel{
+
+  margin: auto;
+  background-color: white;
+  width:  500px;
+  height: 500px;
+  border-radius: 20px;
+  text-align: center;
+  padding-top: 50px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; 
+  
+}
+#sim{
+    height: 40px;
+    width: 60px;
+    background-color: red;
+    border:2px solid white;
+    border-radius: 10px;
+    color: white;
+    margin-left: -60px;
+
+}
+#nao{
+    position: absolute;
+    height: 40px;
+    width: 60px;
+    background-color: red;
+    border:2px solid white;
+    border-radius: 10px;
+    color: white;
+    margin-left: 10px;
+}
+
+</STYle>
+</head>
+<body>
+
+<div class="painel"> 
+
+
+    <h1>FELIZ NOSSO DIA 24</h1>
+    <img src="https://i.pinimg.com/originals/c8/40/98/c8409815e55c2f17fd7524a6934108b1.gif" alt="">
+    <h4>Aceitar continuar comigo independente de brigas, discursões, orgulho, palavras ruins, ouvir entender ao outro, mesmo quando seja dificil?</h4>
+
+<a href="https://youtube.com/shorts/4QcL-b8u4b4?si=O5TDDGLZl8mPcPIw"><button id="sim">Sim! </button></a>
+<button onmouseover="fuja()"  id="nao"> Não!</button>
+
+</div>
+<script>
+
+ function fuja(){
+           var botaoNao = document.getElementById("nao")
+
+           var larguraJanela = window.innerWidth;
+           var alturaJanela = window.innerHeight;
+
+           var maxX = larguraJanela - botaoNao.offsetWidth;
+           var maxY = alturaJanela - botaoNao.offsetHeight;
+
+           var aleatorioX = Math.floor(Math.random() * maxX);
+           var aleatorioY = Math.floor(Math.random() * maxY);
+
+           botaoNao.style.left = aleatorioX + "px";
+           botaoNao.style.top = aleatorioY + "px";
+
+    }
+</script>   
+</body>
+</html>
+<script>
